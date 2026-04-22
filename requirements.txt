@@ -32,7 +32,7 @@ pytest          # tests
 
 # --------- monitoring --------- #
 mlflow>=2.10.0
-psutil>=5.9.0
+psutil>=7.2.2
 
 # --------- l1ra --------- #
 aenum>=3.1.15
