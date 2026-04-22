@@ -11,7 +11,7 @@ hydra-optuna-sweeper==1.2.0
 
 # --------- hf / llm finetuning --------- #
 transformers>=4.38.0
-datasets>=2.18.0
+datasets>=4.8.4
 peft>=0.10.0
 accelerate>=0.28.0
 sentencepiece>=0.1.99
